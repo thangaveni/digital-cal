@@ -1,0 +1,69 @@
+
+body{
+    background-image: url("paris.jpg");
+    background-repeat: no repeat;
+    background-attachment:fixed;
+    background-size:cover;
+    background-color: transparent;
+    align-items: center;
+    justify-content: center;
+    height: 90vh;
+    margin:0;
+}
+tr{
+    
+    width:1000%;
+    height:400%;
+    background-color: aqua;
+}
+input{
+     margin-left: 45%;
+    margin-top:25% ;
+    padding-top: 70px;
+    padding-left:99px;
+    background-color: aquamarine;
+    background-attachment: fixed;
+}
+table {
+  
+  background-color: red;
+  animation-name: table;
+  animation-duration: 4s;
+  margin-left: 40%;
+  margin-top: 25%;
+  
+   background-attachment: fixed;
+}
+
+td{
+    border-radius: 206px;
+    padding: 40px;
+    width: 200;
+    height: 10px;
+     background-attachment: fixed;
+    
+}
+body{
+    
+    margin-left: 95%;
+    margin-top:95% ;
+    align-items: center;
+    justify-content: center;
+     background-attachment: fixed;
+
+}
+
+
+
+@keyframes table {
+  /* from {background-color: red;}
+  to {background-color: yellow;} */
+  0%   {background-color: rgb(3, 31, 4);}
+  25%  {background-color: yellow;}
+  50%  {background-color: blue;}
+  100% {background-color: rgb(128, 0, 66);}
+   50%  {background-color: rgb(255, 0, 0);}
+  100% {background-color: rgb(13, 14, 13);}
+   50%  {background-color: rgb(136, 255, 0);}
+  100% {background-color: rgb(0, 77, 128);}
+}
